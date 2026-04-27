@@ -1,0 +1,6 @@
+exports.TOKEN_EXPIRY = {
+  ACCESS_TOKEN_EXPIRY: "15m",
+  REFRESH_TOKEN_EXPIRY: "7d",
+};
+
+exports.BCRYPT_SALT_ROUNDS = 10;

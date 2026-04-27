@@ -5,7 +5,12 @@ import {
   useRef,
   useLayoutEffect,
 } from "react";
-import { X, ChevronLeft, ChevronRight, MoreHorizontal } from "lucide-react";
+import {
+  IoIosArrowBack,
+  IoIosArrowForward,
+  IoMdMore,
+  IoMdClose,
+} from "react-icons/io";
 
 const StoryModal = ({
   isOpen,
@@ -122,7 +127,7 @@ const StoryModal = ({
         onClick={onClose}
         className="absolute top-6 right-6 text-white hover:text-gray-300 transition-colors z-50"
       >
-        <X size={32} />
+        <IoMdClose size={32} />
       </button>
 
       <div className="relative w-full max-w-[450px] aspect-9/16 bg-slate-900 rounded-xl overflow-hidden shadow-2xl">
@@ -167,7 +172,7 @@ const StoryModal = ({
             </div>
           </div>
           <button className="text-white hover:text-gray-300">
-            <MoreHorizontal size={20} />
+            <IoMdMore size={20} />
           </button>
         </div>
 
@@ -196,13 +201,13 @@ const StoryModal = ({
             currentIndex === 0 ? "opacity-0 pointer-events-none" : "opacity-100"
           }`}
         >
-          <ChevronLeft size={24} />
+          <IoIosArrowBack size={24} />
         </button>
         <button
           onClick={goToNext}
           className="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/20 hover:bg-white/40 flex items-center justify-center text-white transition-all z-30"
         >
-          <ChevronRight size={24} />
+          <IoIosArrowForward size={24} />
         </button>
 
         {/* Footer / Reply (Optional) */}

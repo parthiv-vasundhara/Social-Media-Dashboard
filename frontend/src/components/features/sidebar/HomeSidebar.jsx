@@ -1,4 +1,4 @@
-import { RefreshCw } from "lucide-react";
+import { IoMdRefresh } from "react-icons/io";
 
 export const Suggestions = () => {
   const users = [
@@ -41,7 +41,7 @@ export const Suggestions = () => {
           People you might know
         </h3>
         <button className="text-slate-500 hover:text-slate-700 dark:hover:text-slate-300">
-          <RefreshCw size={16} />
+          <IoMdRefresh size={18} />
         </button>
       </div>
       <div className="space-y-4">

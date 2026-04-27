@@ -1,48 +1,54 @@
 import {
-  Bell,
-  CirclePlus,
-  CircleUserRound,
-  Film,
-  Home,
-  MessageCircle,
-  Search,
-} from "lucide-react";
+  IoMdHome,
+  IoMdSearch,
+  IoMdMail,
+  IoMdVideocam,
+  IoMdNotificationsOutline,
+  IoMdAddCircle,
+  IoMdPerson,
+  IoMdSettings,
+} from "react-icons/io";
 import { ROUTES } from "../routes/routes";
 
 export const menuItems = [
   {
     label: "Home",
-    icon: Home,
+    icon: IoMdHome,
     href: ROUTES.HOME,
   },
   {
     label: "Search",
-    icon: Search,
+    icon: IoMdSearch,
     href: null,
   },
   {
     label: "messages",
-    icon: MessageCircle,
+    icon: IoMdMail,
     href: ROUTES.MESSAGES,
   },
   {
     label: "reels",
-    icon: Film,
+    icon: IoMdVideocam,
     href: ROUTES.REELS,
   },
   {
     label: "notifications",
-    icon: Bell,
+    icon: IoMdNotificationsOutline,
     href: null,
   },
   {
     label: "create",
-    icon: CirclePlus,
+    icon: IoMdAddCircle,
     href: null,
   },
   {
     label: "profile",
-    icon: CircleUserRound,
+    icon: IoMdPerson,
     href: ROUTES.PROFILE,
+  },
+  {
+    label: "settings",
+    icon: IoMdSettings,
+    href: ROUTES.SETTINGS,
   },
 ];

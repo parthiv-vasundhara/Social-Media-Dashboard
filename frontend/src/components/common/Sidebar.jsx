@@ -1,12 +1,13 @@
-import { ChevronRight } from "lucide-react";
 import logo from "../../assets/images/common/logo.svg";
+import logoIcon from "../../assets/images/common/logo-icon.webp";
 import avatar from "../../assets/images/avatar/avatar-3.webp";
 import { menuItems } from "../../data/menuItems";
 import useAppNavigate from "../../hooks/useAppNavigate";
-import ProfileDropdown from "./ProfileDropdown";
-import SearchSidebar from "./SearchSidebar";
-import NotificationSidebar from "./NotificationSidebar";
+import ProfileDropdown from "../features/profile/ProfileDropdown";
+import SearchSidebar from "../features/sidebar/SearchSidebar";
+import NotificationSidebar from "../features/sidebar/NotificationSidebar";
 import { useState, useRef, useEffect } from "react";
+import { IoIosArrowForward } from "react-icons/io";
 
 const Sidebar = () => {
   const { goTo } = useAppNavigate();
@@ -45,8 +46,12 @@ const Sidebar = () => {
       >
         <div className="space-y-6">
           {/* Logo */}
-          <div className="logo-body pt-5 flex justify-center xl:justify-start overflow-hidden">
-            <img src={logo} alt="logo" className="h-8 shrink-0" />
+          <div className="logo-body pt-5 flex justify-center overflow-hidden">
+            <img
+              src={activeDrawer ? logoIcon : logo}
+              alt="logo"
+              className="h-8 shrink-0"
+            />
           </div>
 
           {/* Menu Items */}
@@ -57,9 +62,9 @@ const Sidebar = () => {
               const isDrawerActive = activeDrawer === label.toLowerCase();
               return (
                 <div
-                  className={`flex items-center gap-4 p-3 rounded-lg cursor-pointer transition-all hover:bg-gray-100 dark:hover:bg-slate-800 font-medium capitalize relative ${
+                  className={`flex items-center gap-4 rounded-lg cursor-pointer transition-all hover:bg-gray-100 dark:hover:bg-slate-800 font-medium capitalize relative ${
                     isActive || isDrawerActive ? "text-white" : "text-white/50"
-                  }`}
+                  } ${activeDrawer ? "py-3 justify-center" : "p-3"}`}
                   // className={`flex items-center gap-4 p-3 rounded-lg cursor-pointer transition-all hover:bg-gray-100 dark:hover:bg-slate-800 font-medium capitalize relative ${
                   //   isActive || isDrawerActive
                   //     ? "text-blue-500 bg-blue-50 dark:bg-blue-900/20"
@@ -83,9 +88,7 @@ const Sidebar = () => {
                   </div>
                   <span
                     className={`text-[15px] transition-opacity duration-200 ${
-                      activeDrawer
-                        ? "opacity-0 invisible w-0"
-                        : "hidden xl:block opacity-100 visible"
+                      activeDrawer ? "hidden" : "hidden xl:block"
                     }`}
                   >
                     {label}
@@ -112,7 +115,7 @@ const Sidebar = () => {
           >
             Monroe Parker
           </span>
-          <ChevronRight
+          <IoIosArrowForward
             className={`text-xl ml-auto duration-300 group-hover:-rotate-90 transition-all ${
               activeDrawer
                 ? "opacity-0 invisible"

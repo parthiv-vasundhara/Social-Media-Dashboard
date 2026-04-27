@@ -1,9 +1,9 @@
-import { Camera, ChevronLeft, ChevronRight } from "lucide-react";
+import { FaCamera, FaChevronLeft, FaChevronRight } from "react-icons/fa";
 import { useRef, useState, useEffect } from "react";
-import StoriesProfile from "../components/ui/StoriesProfile";
-import StoryModal from "../components/ui/StoryModal";
+import StoriesProfile from "../components/features/stories/StoriesProfile";
+import StoryModal from "../components/features/stories/StoryModal";
 import PostCard from "../components/ui/PostCard";
-import { Suggestions } from "../components/ui/HomeSidebar";
+import { Suggestions } from "../components/features/sidebar/HomeSidebar";
 import { storiesData } from "../data/stories";
 import { postsData } from "../data/posts";
 
@@ -11,7 +11,6 @@ const Home = () => {
   const scrollRef = useRef(null);
   const [stories, setStories] = useState(storiesData);
   const [posts] = useState(postsData);
-
   const [showLeft, setShowLeft] = useState(false);
   const [showRight, setShowRight] = useState(true);
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -80,7 +79,7 @@ const Home = () => {
             >
               <li className="shrink-0 flex items-center justify-center">
                 <div className="md:w-[78px] md:h-[78px] w-14 h-14 rounded-full relative border-2 border-dashed grid place-items-center bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-700 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
-                  <Camera className="w-6 h-6 text-slate-500" />
+                  <FaCamera className="w-6 h-6 text-slate-500" />
                 </div>
               </li>
               {stories.map((story, index) => (
@@ -99,7 +98,7 @@ const Home = () => {
                 onClick={() => scroll("left")}
                 className="absolute -translate-y-1/2 bg-white shadow-md rounded-full top-1/2 -left-4 w-8 h-8 flex items-center justify-center dark:bg-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 transition-all z-10"
               >
-                <ChevronLeft size={20} />
+                <FaChevronLeft size={20} />
               </button>
             )}
 
@@ -108,7 +107,7 @@ const Home = () => {
                 onClick={() => scroll("right")}
                 className="absolute -translate-y-1/2 bg-white shadow-md rounded-full top-1/2 -right-4 w-8 h-8 flex items-center justify-center dark:bg-slate-800 dark:text-white hover:bg-slate-50 dark:hover:bg-slate-700 transition-all z-10"
               >
-                <ChevronRight size={20} />
+                <FaChevronRight size={20} />
               </button>
             )}
           </div>

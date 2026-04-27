@@ -1,13 +1,14 @@
 import {
-  Heart,
-  MessageCircle,
-  Send,
-  Share2,
-  MoreHorizontal,
-  ChevronDown,
-} from "lucide-react";
+  IoMdHeart,
+  IoMdChatbubbles,
+  IoMdSend,
+  IoMdShare,
+  IoMdArrowDropdown,
+  IoMdMore,
+} from "react-icons/io";
+
 import { useState, useRef, useEffect } from "react";
-import ProfileActionDropdown from "./ProfileActionDropdown";
+import ProfileActionDropdown from "../features/profile/ProfileActionDropdown";
 
 const PostCard = ({ post }) => {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
@@ -51,7 +52,7 @@ const PostCard = ({ post }) => {
                 : "text-slate-500 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-slate-700 dark:hover:text-slate-300"
             }`}
           >
-            <MoreHorizontal size={20} />
+            <IoMdMore size={20} className="rotate-90" />
           </button>
 
           {/* Dropdown Menu */}
@@ -75,7 +76,7 @@ const PostCard = ({ post }) => {
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-1.5 group cursor-pointer">
             <div className="p-2 rounded-full group-hover:bg-red-50 dark:group-hover:bg-red-900/20 transition-colors">
-              <Heart
+              <IoMdHeart
                 size={22}
                 className="text-slate-700 dark:text-slate-300 group-hover:text-red-500"
               />
@@ -86,7 +87,7 @@ const PostCard = ({ post }) => {
           </div>
           <div className="flex items-center gap-1.5 group cursor-pointer">
             <div className="p-2 rounded-full group-hover:bg-blue-50 dark:group-hover:bg-blue-900/20 transition-colors">
-              <MessageCircle
+              <IoMdChatbubbles
                 size={22}
                 className="text-slate-700 dark:text-slate-300 group-hover:text-blue-500"
               />
@@ -98,10 +99,10 @@ const PostCard = ({ post }) => {
         </div>
         <div className="flex items-center gap-2">
           <button className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors text-slate-700 dark:text-slate-300">
-            <Send size={20} />
+            <IoMdSend size={20} />
           </button>
           <button className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors text-slate-700 dark:text-slate-300">
-            <Share2 size={20} />
+            <IoMdShare size={20} />
           </button>
         </div>
       </div>
@@ -129,7 +130,7 @@ const PostCard = ({ post }) => {
         ))}
 
         <button className="flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-slate-700 dark:hover:text-slate-300 transition-colors">
-          <ChevronDown size={14} />
+          <IoMdArrowDropdown size={14} />
           More Comment
         </button>
 

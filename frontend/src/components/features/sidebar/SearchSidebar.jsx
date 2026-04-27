@@ -1,59 +1,7 @@
-import { Search } from "lucide-react";
+import { IoMdSearch } from "react-icons/io";
+import { recentSearches } from "../../../data/recentSearches";
 
 const SearchSidebar = ({ isOpen }) => {
-  const recentSearches = [
-    {
-      id: 1,
-      name: "Johnson smith",
-      subtitle: "Suggested For You",
-      avatar: "https://i.pravatar.cc/150?u=11",
-      type: "user",
-    },
-    {
-      id: 2,
-      name: "James Lewis",
-      subtitle: "Followed By Johnson",
-      avatar: "https://i.pravatar.cc/150?u=12",
-      type: "user",
-      hasFollow: true,
-    },
-    {
-      id: 3,
-      name: "artificial intelligence",
-      subtitle: "13,352K post",
-      type: "hashtag",
-    },
-    {
-      id: 4,
-      name: "Monroe Parker",
-      subtitle: "Parker . following",
-      avatar: "https://i.pravatar.cc/150?u=1",
-      type: "user",
-    },
-    {
-      id: 5,
-      name: "Johnson smith",
-      subtitle: "Suggested For You",
-      avatar: "https://i.pravatar.cc/150?u=13",
-      type: "user",
-    },
-    {
-      id: 6,
-      name: "James Lewis",
-      subtitle: "Followed By Johnson",
-      avatar: "https://i.pravatar.cc/150?u=14",
-      type: "user",
-      hasFollow: true,
-    },
-    { id: 7, name: "Ui Designers", subtitle: "9,362K post", type: "hashtag" },
-    {
-      id: 8,
-      name: "Affiliate marketing",
-      subtitle: "4,248K post",
-      type: "hashtag",
-    },
-  ];
-
   return (
     <div
       className={`fixed inset-y-0 left-[72px] w-[350px] bg-white dark:bg-slate-900 shadow-2xl z-45 transition-transform duration-300 ease-in-out border-l border-slate-100 dark:border-slate-800 ${
@@ -64,13 +12,13 @@ const SearchSidebar = ({ isOpen }) => {
         {/* Header */}
         <div className="p-6 pb-4">
           <div className="flex items-center justify-between mb-6">
-            <h2 className="text-2xl font-bold text-slate-900 dark:text-slate-100">
+            <h2 className="text-2xl font-medium text-slate-900 dark:text-slate-100">
               Search
             </h2>
           </div>
 
           <div className="relative">
-            <Search
+            <IoMdSearch
               className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
               size={18}
             />
@@ -78,6 +26,8 @@ const SearchSidebar = ({ isOpen }) => {
               type="text"
               placeholder="Search"
               className="w-full bg-slate-100 dark:bg-slate-800 rounded-lg py-2.5 pl-10 pr-4 text-slate-900 dark:text-slate-100 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
+              id="search"
+              name="search"
             />
           </div>
         </div>

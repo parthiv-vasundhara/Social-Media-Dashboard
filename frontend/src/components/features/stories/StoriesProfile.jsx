@@ -1,4 +1,4 @@
-import avatarDefault from "../../assets/images/avatar/avatar-3.webp";
+import avatarDefault from "../../../assets/images/avatar/avatar-3.webp";
 
 const StoriesProfile = ({ seen = false, onClick, avatar }) => {
   return (

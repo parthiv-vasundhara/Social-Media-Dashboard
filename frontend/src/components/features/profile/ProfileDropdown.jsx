@@ -1,17 +1,22 @@
-import { User, Bookmark, Settings, LogOut } from "lucide-react";
-import avatar from "../../assets/images/avatar/avatar-3.webp";
+import {
+  IoMdPerson,
+  IoMdBookmark,
+  IoMdSettings,
+  IoMdLogOut,
+} from "react-icons/io";
+import avatar from "../../../assets/images/avatar/avatar-3.webp";
 import { Link } from "react-router-dom";
 
 const ProfileDropdown = () => {
   const menuItems = [
-    { icon: <User size={20} />, label: "Profile" },
-    { icon: <Bookmark size={20} />, label: "Upgrade" },
-    { icon: <Settings size={20} />, label: "Account Setting" },
-    { icon: <LogOut size={20} />, label: "Log Out" },
+    { icon: <IoMdPerson size={20} />, label: "Profile" },
+    { icon: <IoMdBookmark size={20} />, label: "Upgrade" },
+    { icon: <IoMdSettings size={20} />, label: "Account Setting" },
+    { icon: <IoMdLogOut size={20} />, label: "Logout" },
   ];
 
   return (
-    <div className="bg-white sm:w-64 2xl:w-[calc(100%-16px)] w-full shadow-lg border border-border2 rounded-xl overflow-hidden max-md:top-auto! max-md:bottom-16 dark:bg-dark2 absolute bottom-full left-0 opacity-0 translate-y-5 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-300 ease-out z-50">
+    <div className="bg-white sm:w-64 w-full shadow-lg border border-border2 rounded-xl overflow-hidden max-md:top-auto! max-md:bottom-16 dark:bg-dark2 absolute bottom-full left-0 opacity-0 translate-y-5 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-300 ease-out z-50">
       <div className="w-full h-1.5 bg-linear-to-r to-purple-500 via-red-500 from-pink-500"></div>
 
       <div className="profile-info">

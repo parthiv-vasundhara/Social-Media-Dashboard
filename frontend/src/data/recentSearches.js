@@ -1,0 +1,52 @@
+export const recentSearches = [
+  {
+    id: 1,
+    name: "Johnson smith",
+    subtitle: "Suggested For You",
+    avatar: "https://i.pravatar.cc/150?u=11",
+    type: "user",
+  },
+  {
+    id: 2,
+    name: "James Lewis",
+    subtitle: "Followed By Johnson",
+    avatar: "https://i.pravatar.cc/150?u=12",
+    type: "user",
+    hasFollow: true,
+  },
+  {
+    id: 3,
+    name: "artificial intelligence",
+    subtitle: "13,352K post",
+    type: "hashtag",
+  },
+  {
+    id: 4,
+    name: "Monroe Parker",
+    subtitle: "Parker . following",
+    avatar: "https://i.pravatar.cc/150?u=1",
+    type: "user",
+  },
+  {
+    id: 5,
+    name: "Johnson smith",
+    subtitle: "Suggested For You",
+    avatar: "https://i.pravatar.cc/150?u=13",
+    type: "user",
+  },
+  {
+    id: 6,
+    name: "James Lewis",
+    subtitle: "Followed By Johnson",
+    avatar: "https://i.pravatar.cc/150?u=14",
+    type: "user",
+    hasFollow: true,
+  },
+  { id: 7, name: "Ui Designers", subtitle: "9,362K post", type: "hashtag" },
+  {
+    id: 8,
+    name: "Affiliate marketing",
+    subtitle: "4,248K post",
+    type: "hashtag",
+  },
+];

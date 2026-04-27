@@ -1,0 +1,35 @@
+export  const notifications = [
+    {
+      id: 1,
+      type: "like",
+      user: "Johnson smith",
+      avatar: "https://i.pravatar.cc/150?u=11",
+      time: "2h",
+      content: "liked your post",
+    },
+    {
+      id: 2,
+      type: "follow",
+      user: "James Lewis",
+      avatar: "https://i.pravatar.cc/150?u=12",
+      time: "4h",
+      content: "started following you",
+      hasFollow: true,
+    },
+    {
+      id: 3,
+      type: "comment",
+      user: "Monroe Parker",
+      avatar: "https://i.pravatar.cc/150?u=1",
+      time: "5h",
+      content: "commented: Great photo! 😍",
+    },
+    {
+      id: 4,
+      type: "like",
+      user: "Martin Gray",
+      avatar: "https://i.pravatar.cc/150?u=15",
+      time: "8h",
+      content: "liked your story",
+    },
+  ];

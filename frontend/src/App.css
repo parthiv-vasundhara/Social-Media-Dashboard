@@ -1,0 +1,15 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "inter", system-ui, sans-serif;
+}
+
+::-webkit-scrollbar {
+  height: 0px !important;
+  width: 0px !important;
+}
+
+button {
+  cursor: pointer;
+}

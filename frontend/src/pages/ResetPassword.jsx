@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { ROUTES } from "../routes/routes";
 import AuthLayout from "../components/layouts/AuthLayout";
-import { IoMdEye, IoMdEyeOff, IoMdArrowBack, IoMdLock } from "react-icons/io";
+import { IoMdEye, IoMdEyeOff, IoMdArrowBack } from "react-icons/io";
 
 const ResetPassword = () => {
   const navigate = useNavigate();
@@ -29,8 +29,11 @@ const ResetPassword = () => {
       subtitle="Your new password must be different from previous passwords."
     >
       <form onSubmit={handleSubmit} className="space-y-5">
-        <div className="input-field"    >
-          <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5" htmlFor="password">
+        <div className="input-field">
+          <label
+            className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5"
+            htmlFor="password"
+          >
             New Password
           </label>
           <div className="relative">
@@ -40,13 +43,9 @@ const ResetPassword = () => {
               name="password"
               value={formData.password}
               onChange={handleChange}
-              className="w-full bg-slate-50 dark:bg-slate-800 dark:text-white/90 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-2.5 pl-11 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
+              className="w-full bg-slate-50 dark:bg-slate-800 dark:text-white/90 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
               placeholder="••••••••"
               required
-            />
-            <IoMdLock
-              className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"
-              size={18}
             />
             <button
               type="button"
@@ -57,8 +56,11 @@ const ResetPassword = () => {
             </button>
           </div>
         </div>
-        <div className="input-field"    >
-          <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5" htmlFor="confirmPassword">
+        <div className="input-field">
+          <label
+            className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-1.5"
+            htmlFor="confirmPassword"
+          >
             Confirm Password
           </label>
           <div className="relative">
@@ -69,13 +71,9 @@ const ResetPassword = () => {
               name="confirmPassword"
               value={formData.confirmPassword}
               onChange={handleChange}
-              className="w-full bg-slate-50 dark:bg-slate-800 dark:text-white/90 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-2.5 pl-11 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
+              className="w-full bg-slate-50 dark:bg-slate-800 dark:text-white/90 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
               placeholder="••••••••"
               required
-            />
-            <IoMdLock
-              className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"
-              size={18}
             />
           </div>
         </div>
